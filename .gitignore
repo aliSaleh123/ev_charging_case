@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+
+# PyCharm / JetBrains project files
+.idea/
+*.iml
+.pytest_cache/

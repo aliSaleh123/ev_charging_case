@@ -1,0 +1,4 @@
+pyomo>=6.9
+highspy>=1.7
+pytest  # optional, for tests/
+ruff  # optional, linting and formatting
